@@ -1,0 +1,23 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Ignored default folder with query files
+/queries/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+
+
+
+public class HelloWorld {
+
+    public static void main(String[] args) {
+
+        System.out.println("My Wife Is Hot");
+        System.out.println("My Name is King Charles");
+        System.out.println("I am the Righeauness of God");
+
+    }
+}
